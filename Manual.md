@@ -3,16 +3,18 @@
 This plugin allows creating polygonal buffers around points; several types of polygons are possible.
 The plugin reads a vector file in input. If the vector file is not a point file, the centroid of each feature will be used as the central point around which to draw a polygon.
 
+# The interface
+
 ![UI](https://github.com/BrunoCombal/PointToPolygon/blob/master/help/source/_static/ui.png)
 
-# Inputs
+## Inputs
 A vector file of points, lines or polygons.
 
-# Output
+## Output
 An ESRI shapefile of polygon, one polygon around the centroid of each feature found in the input file.
 The input file fields and their values are copied from the input to the output.
 
-# Polygons
+## Polygons
 The plugins can draw the following polygons around input points or centroids:
 * square of dimensions 2xpaddingX by 2xpaddingX;
 * rectangle of dimensions 2xpaddingX by 2xpaddingY;
@@ -20,5 +22,5 @@ The plugins can draw the following polygons around input points or centroids:
 
 You can also apply a rotation to the generated polygons, defining a rotation angle (positive or negative, in degrees).
 
-# Generating centroids
+## Generating centroids
 It can be useful to extract the centroids of an input shapefile containing lines or polygon. Click the option "Export centroid of the input features", to save the centroids of the input feature (you must define an output file, paddingX and paddingY are disabled).
