@@ -1,9 +1,16 @@
 This plugin allows to create polygonal buffers around points; several types of polygons are possible.
-The plugin reads a vector file in input. If the vector file is not a point file, the centroid of each feature will be used as the central points around which to draw polygons.
+The plugin reads a vector file in input. If the vector file is not a point file, the centroid of each feature will be used as the central point around which to draw a polygon.
 
 # Inputs
 A vector file of points, lines or polygons.
 
 # Output
 An ESRI shapefile of polygon, one polygon around the centroid of each feature found in the input file.
+
+# Polygons
+The plugins can draw the following polygons around input points or centroids:
+* square of dimensions 2xpaddingX by 2xpaddingX;
+* rectangle of dimensions 2xpaddingX by 2xpaddingY;
+* hexagon, its dimensions is defined by paddingX, which is the distance from the hexagon tips to the point of centroid.
+
 
